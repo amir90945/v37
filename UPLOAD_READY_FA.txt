@@ -1,0 +1,32 @@
+VordexFX PRO Bot v4.2.2 - بسته نهایی آماده استقرار
+
+این بسته شامل کل سورس و جزئیات ربات است:
+- قالب جدید Storm/Vortex برای عکس سیگنال
+- پرداخت تتر قابل فعال/غیرفعال‌شدن توسط ادمین
+- تنظیم کیف پول، شبکه و نرخ تبدیل USDT از پنل مدیریت
+- ارسال رسید تتر، تأیید امن، لینک یک‌بارمصرف و حذف خودکار پایان اشتراک
+- کنترل تمام ۳۷ متن ثابت عکس از داخل مدیریت سیگنال ادمین
+- فایل‌های اصلی: main.py، bot.py، config.py
+- پوشه‌های core، modules، data، ui، scripts، assets، tests، webapp
+- Dockerfile، railway.toml، Procfile و docker-compose.yml
+- فایل restore_runtime.py و آرشیو پشتیبان vordex_runtime.zip
+- requirements و نمونه متغیرهای محیطی
+- مستندات و گزارش‌های نسخه
+
+نکته مهم برای GitHub:
+خود GitHub فایل ZIP را خودکار Extract نمی‌کند. ابتدا این ZIP را در کامپیوتر Extract کنید، سپس همه محتویات داخل آن را در ریشه Repository آپلود کنید. فایل‌ها نباید داخل یک پوشه اضافه قرار بگیرند.
+
+پس از آپلود، در ریشه Repository باید حداقل این موارد دیده شوند:
+Dockerfile
+restore_runtime.py
+vordex_runtime.zip
+main.py
+bot.py
+requirements.txt
+core/
+modules/
+data/
+
+اگر GitHub هنگام آپلود پوشه‌های داخلی را حذف کند، Dockerfile با کمک vordex_runtime.zip آن‌ها را هنگام Build بازیابی می‌کند.
+
+بررسی Build آفلاین: python main.py --check

@@ -1,0 +1,39 @@
+{
+  "version": "4.2.4",
+  "release_date": "2026-06-28",
+  "admin_control_modules": 39,
+  "telegram_handlers": 295,
+  "persistent_conversations": 24,
+  "automated_tests": 254,
+  "validation": {
+    "compile": true,
+    "ruff": true,
+    "pytest": true,
+    "bandit": true,
+    "offline_preflight": true,
+    "package_integrity": true,
+    "application_build": true,
+    "signal_renderer_build": true,
+    "clean_seed_database": true,
+    "railway_incomplete_upload_recovery": true,
+    "non_overwriting_runtime_restore": true
+  },
+  "excluded_by_request": [
+    "two-step approval",
+    "Mini App redesign"
+  ],
+  "notes": [
+    "Public discount quick-create now accepts CODE | PERCENT and automatically activates the code for exactly seven days.",
+    "Public campaign codes automatically become expired at the end of their window and can be expired immediately by an admin button.",
+    "Expired public codes cannot be accidentally reactivated or broadcast.",
+    "Ticket attachments from admins are delivered directly by stored Telegram file_id for photo, document, video, voice and audio replies.",
+    "Direct ticket replies are delivered independently from optional marketing notification preferences.",
+    "Attachment delivery failures fall back to a clear text notification while preserving the attachment in ticket history.",
+    "Railway startup no longer fails when BOT_USERNAME is pasted in an invalid or URL format.",
+    "BOT_USERNAME now accepts @name, t.me/name, telegram.me/name and deep-link formats.",
+    "The authenticated bot username is detected from Telegram at post-init and used for referral and Mini App links.",
+    "Invalid BOT_USERNAME values are ignored with a warning instead of stopping the service.",
+    "Online preflight reports username mismatches as warnings because the token identity is authoritative.",
+    "Added python main.py --check for deterministic offline Railway/Docker build validation."
+  ]
+}

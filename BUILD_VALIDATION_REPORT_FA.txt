@@ -1,0 +1,29 @@
+VordexFX PRO Bot v4.2.2 — گزارش نهایی Main و Building
+
+اصلاحات انجام‌شده:
+- اضافه‌شدن python main.py --check برای Build آفلاین کامل
+- اجرای pip check، compileall و Build کامل Application در Dockerfile
+- ثابت‌شدن Docker روی python:3.12-slim-bookworm
+- بازیابی فقط فایل‌های مفقود توسط restore_runtime.py بدون بازنویسی فایل موجود
+- حذف دیتابیس SQLite و Backupهای آلوده به داده تست از Release
+- ساخت خودکار SQLite از data/database.json در اولین اجرا
+- هماهنگی DB_FILE در Docker entrypoint و config.py
+- اضافه‌شدن preflight صریح با --offline
+- ساخت ZIP نهایی Flat با main.py در ریشه
+
+نتایج بررسی:
+- Python Compile: PASS
+- Ruff: PASS
+- Bandit: PASS (0 issue)
+- Main Offline Build Check: PASS
+- Telegram Handlers: 294
+- Persistent Conversations: 24
+- Automated Tests: 249 PASS
+- BUY/SELL Image Rendering: PASS
+- Runtime Bundle SHA-256/CRC: PASS
+- Incomplete GitHub/Railway Upload Recovery: PASS
+- Existing-file Non-overwrite Test: PASS
+- Clean Seed Database Test: PASS
+- Final ZIP CRC: PASS
+
+اتصال واقعی به Telegram انجام نشده است، زیرا توکن واقعی داخل بسته قرار ندارد.

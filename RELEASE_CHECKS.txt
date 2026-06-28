@@ -1,0 +1,19 @@
+VordexFX PRO Bot v4.2.4
+Public discount automation and ticket attachment delivery fix
+Public code quick-create accepts CODE | PERCENT
+Quick public codes activate immediately and expire automatically after exactly 7 days
+Admins can expire a public code immediately with one button
+Expired public codes cannot be reactivated or broadcast
+Admin ticket replies deliver photo, document, video, voice and audio by stored Telegram file_id
+Support replies are not suppressed by optional marketing notification preferences
+295 Telegram handlers built successfully
+24 persistent ConversationHandlers configured
+254 tests collected
+All test groups passed
+Ruff passed on changed files
+Bandit passed on changed executable files
+Python compile passed
+Offline application build check passed
+Runtime fallback archive rebuilt and checksum verified
+Final ZIP CRC and SHA-256 verification passed
+Real Telegram startup was not performed because no production BOT_TOKEN is embedded
